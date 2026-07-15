@@ -1,0 +1,5 @@
+# Saída gerada em tempo de execução (relatórios e logs) — nunca versionada
+reports/*
+!reports/.gitkeep
+logs/*
+!logs/.gitkeep
